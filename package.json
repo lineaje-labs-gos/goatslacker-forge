@@ -1,7 +1,7 @@
 {
   "name": "forge",
   "author": "Josh Perez <josh@goatslacker.com>",
-  "version": "2.3.0",
+  "version": "2.3.0-lineaje-01",
   "description": "A no customization 'build' system",
   "keywords": [
     "build",
@@ -15,7 +15,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/goatslacker/forge.git"
+    "url": "https://github.com/lineaje-labs-gos/goatslacker-forge"
   },
   "dependencies": {
     "fu": "*",
